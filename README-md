@@ -1,0 +1,55 @@
+Esto es lo que sale en consola no supe como subir la captura jajaja :C
+
+<<< Sistema Básico de Reservas de Salas >>>
+
+Reserva con ID 101 agregada.
+Reserva con ID 102 agregada.
+Reserva con ID 103 agregada.
+
+--- Usando Setter para Modificar Reserva 101 ---
+Fecha original de Reserva 101: 2025-12-15
+Fecha modificada de Reserva 101: 2025-12-18
+Nueva duración de Reserva 101: 5 hrs
+
+--- Listado de Reservas Activas (3) ---
+--- Detalles de la Reserva ---
+ID: 101
+Cliente: Acme Corp
+Fecha: 2025-12-18
+Duración (horas): 5
+--- Detalles de la Reserva ---
+ID: 102
+Cliente: Beta Solutions
+Fecha: 2025-12-16
+Duración (horas): 2
+--- Detalles de la Reserva ---
+ID: 103
+Cliente: Gamma Ltd
+Fecha: 2025-12-17
+Duración (horas): 4
+-------------------------------------------------
+
+--- Conteo de Reservas ---
+Total de reservas activas: 3
+
+--- Intentando Eliminar Reserva 102 ---
+Reserva con ID 102 eliminada con éxito.
+
+--- Intentando Eliminar ID inexistente (999) ---
+
+--- Listado de Reservas Activas (2) ---
+--- Detalles de la Reserva ---
+ID: 101
+Cliente: Acme Corp
+Fecha: 2025-12-18
+Duración (horas): 5
+--- Detalles de la Reserva ---
+ID: 103
+Cliente: Gamma Ltd
+Fecha: 2025-12-17
+Duración (horas): 4
+-------------------------------------------------
+
+--- Conteo Final de Reservas ---
+Total final de reservas activas: 2
+ERROR al eliminar reserva: El ID 999 no fue encontrado en el sistema.
